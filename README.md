@@ -157,7 +157,9 @@ Saint Peter's University, Jersey City, NJ *(Feb 2023 – Feb 2025)*
 
 I'm passionate about collaborating on **AI/ML projects**, **Generative AI applications**, and **MLOps initiatives**.
 
-- 📧 **Email:** [Yaswanth.pati45@gmail.com](mailto:Yaswanth.pati45@gmail.com)
+- 📧 **Email:** [yaswanthpati@mycvcareer.com
+](yaswanthpati@mycvcareer.com
+)
 - 📱 **Phone:** +1 (908) 336-2310
 - 💼 **LinkedIn:** [linkedin.com/in/yaswanth-pati](https://linkedin.com/in/yaswanth-pati)
 
