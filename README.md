@@ -161,7 +161,7 @@ I'm passionate about collaborating on **AI/ML projects**, **Generative AI applic
 ](yaswanthpati@mycvcareer.com
 )
 - 📱 **Phone:** +1 (908) 336-2310
-- 💼 **LinkedIn:** [linkedin.com/in/yaswanth-pati](https://linkedin.com/in/yaswanth-pati)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/yaswanth-p89/](https://www.linkedin.com/in/yaswanth-p89/)
 
 ---
 
